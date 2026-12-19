@@ -99,9 +99,9 @@ SKILLS: `Python` `PySpark` `Databricks` `AWS Cloud` `Linux` `SQl` `Git`  `NoSQL`
  ![](https://raw.githubusercontent.com/AnuAlli/github-stat/master/generated/languages.svg#gh-light-mode-only)
 
 <!-- PROJECT-SESSIONS:START -->
-## Project sessions
+## Projects
 
-Hands-on projects built, tested and published in public. Newest first.
+Projects I chose to build, tested and published in public. Newest first.
 
-- **[Slowly Changing Dimensions with Snowflake Streams and Tasks (Offline Reference)](https://github.com/AnuAlli/how-to-deal-with-slowly-changing-dimensions-using-snowflake)** — Offline SCD Type 1 and Type 2 reference pipeline on 5 synthetic daily customer batches and 76 customers: 97 change events, 97 Type 2 versions, 29 tests passed; Snowflake templates not deployed.
+- **[Customer Dimension History with Snowflake Streams and Tasks](https://github.com/AnuAlli/how-to-deal-with-slowly-changing-dimensions-using-snowflake)** — SCD Type 1 and Type 2 pipeline on 5 synthetic daily customer batches and 76 customers: 97 change events, 97 Type 2 versions, 29 tests passed; Snowflake templates not deployed.
 <!-- PROJECT-SESSIONS:END -->
