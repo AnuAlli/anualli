@@ -103,5 +103,6 @@ SKILLS: `Python` `PySpark` `Databricks` `AWS Cloud` `Linux` `SQl` `Git`  `NoSQL`
 
 Projects I chose to build, tested and published in public. Newest first.
 
+- **[Insurance Pricing Forecast with XGBoost](https://github.com/AnuAlli/insurance-pricing-forecast-using-xgboost-regressor)** — Medical charges regression on 1,337 cleaned policyholders from the public insurance dataset: held-out test RMSE $4,270.27 and R2 0.9008 with Bayes-tuned XGBoost versus $5,956.34 for a one-hot linear baseline; 12 tests passed; local analysis, not deployed.
 - **[Customer Dimension History with Snowflake Streams and Tasks](https://github.com/AnuAlli/how-to-deal-with-slowly-changing-dimensions-using-snowflake)** — SCD Type 1 and Type 2 pipeline on 5 synthetic daily customer batches and 76 customers: 97 change events, 97 Type 2 versions, 29 tests passed; Snowflake templates not deployed.
 <!-- PROJECT-SESSIONS:END -->
